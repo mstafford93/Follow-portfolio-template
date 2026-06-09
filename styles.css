@@ -76,6 +76,36 @@ nav p {
     font-size: 1.25rem;
 }
 
+/*Challange 2 nav*/
+
+.chall-2-nav {
+    justify-content: center;
+    align-items: center;
+}
+
+.chall-2-nav i {
+    font-size: 1.25rem;
+    color: aqua;
+    display: none;
+}
+
+.chall-2-nav .name {
+    margin-left: 10px;
+    color: aqua;
+    font-family: "Pacifico", cursive;
+    font-size: 1.25rem;
+    justify-self: center;
+}
+
+@media screen and (max-width:600px) {
+    .chall-2-nav{
+        justify-content: space-around;
+    }
+
+    .chall-2-nav i{
+        display: flex;
+    }
+}
 /*Main Styles*/
 
 main {
