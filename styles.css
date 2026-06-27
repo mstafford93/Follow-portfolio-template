@@ -97,6 +97,285 @@ nav p {
     justify-self: center;
 }
 
+.mobile-img {
+    display: none;
+}
+
+section img {
+    height:200px;
+    max-width:400px;
+}
+
+section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 40vh;
+    width: 100vw;
+}
+
+.section-1 {
+    margin-top: 50px;
+    justify-content: space-around;
+}
+
+section aside {
+    width: 50%;
+}
+
+.long-buttons {
+    display: block;
+}
+
+.long-buttons button {
+    width: 100%;
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+.darker-button {
+    background-color: black;
+    color: whitesmoke;
+}
+
+.section-3 p {
+    display: flex;
+}
+
+.section-3 i {
+    font-size: 2rem;
+    margin-right: 10px;
+}
+
+.section-2, .section-4 {
+    background-color: black;
+    color: grey;
+}
+
+/*Challange 3*/
+.chall-3-nav {
+    justify-content: space-around;
+    margin: 5px;
+    background-color: gray;
+    box-shadow: none;
+    position: relative;
+}
+
+.chall-3-nav ul {
+    background-color: white;
+    border: 1px black solid;
+    padding: 0;
+    height:100%;
+}
+
+.chall-3-nav li {
+    padding: 0;
+    margin: 0;
+    margin-right: 20px;
+    padding: 0px 30px;
+    height:100%;
+}
+
+
+.chall-3-nav .current-page {
+    background-color: rgb(31, 5, 124);
+    padding: 1rem;
+    color: white;
+}
+
+.chall-3-nav li:hover {
+    border-bottom: none;
+}
+
+.hero {
+    display: block;
+    margin-top: 3rem;
+    margin-left: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    width: fit-content;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero h3 {
+    font-size: 24px;
+}
+
+.sponsers {
+    display: block;
+    height: 70vh;
+}
+
+.sponsers h2, .sponsers h5, .sponser-squares {
+    justify-self: center;
+}
+
+.sponser-squares {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sponser-box {
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    align-content: center;
+    background-color: white;
+    margin: 2rem;
+}
+
+.chall-3-footer {
+    display: flex;
+}
+
+.email-me input, .email-me button, .email-me textarea {
+    display: block;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+.footer-nav a{
+    text-decoration: none;
+    color: black;
+}
+
+.footer-logo {
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: aqua;
+    color: blue;
+    font-size: 10px;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+footer .contact-logo {
+    display: flex;
+}
+
+.footer-socials i{
+    padding: 0.75rem;
+    background-color: whitesmoke;
+    color: black;
+    border-radius: 50%;
+    margin: 5px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+/*Challange 4*/
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aqua;
+    font-size: 1.25rem;
+}
+
+.search-bar i {
+    margin-right: 5px;
+
+}
+
+.search-bar i:hover {
+    color: aquamarine;
+}
+
+.search-bar input {
+    margin: 0px 5px;
+    border-radius: 8px;
+}
+
+.chall-4-nav {
+    justify-content: space-around;
+    margin: 5px;
+    background-color: gray;
+    box-shadow: none;
+    position: relative;
+}
+
+.chall-4-nav ul {
+    background-color: white;
+    border: 1px black solid;
+    padding: 0;
+    
+}
+
+.chall-4-nav li {
+    padding: 0;
+    margin: 0;
+    margin-right: 20px;
+    padding: 0px 30px;
+    
+}
+
+
+.chall-4-nav .current-page {
+    background-color: rgb(31, 5, 124);
+    padding: 1rem;
+    color: white;
+}
+
+.chall-4-nav li:hover {
+    border-bottom: none;
+}
+
+.chall-4-background {
+    background-color: grey;
+    background-image: none;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-blend-mode: darken;
+}
+
+
+.form-box {
+    background-color: white;
+    z-index: 999;
+    align-self: center;
+    padding: 2rem;
+    display: block;
+    justify-items: center;
+    border-radius: 8px;
+    position: fixed;
+}
+
+.form-both {
+    display: flex;
+}
+
+.form-box input, .form-box label {
+    margin: 1rem;
+}
+
+.form-button {
+    display: flex;
+    justify-content: center;
+}
+
+.chall-4-imgs {
+    display: flex;
+    justify-content: space-around;
+    position:relative;
+    top: 70%;
+    width: 100vw;
+}
+
+.chall-4-imgs img {
+    height: 150px;
+    width: 300px;
+}
+
+
+
 @media screen and (max-width:600px) {
     .chall-2-nav{
         justify-content: space-around;
@@ -104,6 +383,41 @@ nav p {
 
     .chall-2-nav i{
         display: flex;
+    }
+
+    .mobile-img {
+        display: flex;
+        justify-content: center;
+        margin-top: 5rem;
+        background-color: white;
+    }
+
+    .hide-mobile{
+        display: none;
+        justify-content: center;
+    }
+
+    .section-3 .hide-mobile {
+        display: none;
+    }
+
+    section {
+        height: 30vh;
+        width: 100vw;
+    }
+
+    .section-1 {
+        height: 10vh;
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .section-3 {
+        background-color: white;
+    }
+
+    .section-4 aside{
+        width: 95vw;
     }
 }
 /*Main Styles*/
