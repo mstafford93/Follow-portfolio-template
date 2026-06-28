@@ -1,0 +1,95 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: grey;
+}
+
+nav {
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    align-items: center;
+    background-color: whitesmoke;
+    height: 3.95rem;
+    position: sticky;
+    top: 0;
+    align-self: start;
+
+}
+
+nav div {
+    display: flex;
+    margin: 0px 1.5rem;
+}
+
+nav img {
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    align-self: center;
+    margin-right: 1.5rem;
+}
+
+nav h2 {
+    margin: 0.5rem;
+    color: aquamarine;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    align-self: center;
+}
+
+nav a {
+    text-decoration: none;
+    align-self: center;
+    color: black;
+}
+
+nav a:hover {
+    color: rgb(91, 187, 155);
+}
+
+.sidebar-main {
+    display: grid;
+    grid-template-columns: auto 1fr; /*Auto for side bar, 1fr so main content fills page*/
+}
+
+aside {
+    background-color: whitesmoke;
+    box-sizing: border-box;
+    height: 90vh;
+    margin-left: -3rem;
+    width: 250px;
+    position: sticky;
+    top: 3.95rem;
+    align-self: start;
+}
+
+
+aside ul {
+    list-style: none;
+
+}
+
+aside li {
+    padding: 1rem;
+}
+
+aside a {
+    text-decoration: none;
+    color: black;
+}
+aside i {
+    margin-right: 0.5rem;
+}
+
+.sub-menu {
+    /*display:none*/
+}
+
+
+.test {
+    border: 1px solid black;
+    background-color: white;
+    margin: 1rem;
+}
