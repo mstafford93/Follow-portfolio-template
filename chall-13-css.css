@@ -17,6 +17,10 @@ nav {
 
 }
 
+.mobile {
+   visibility: hidden;
+}
+
 nav div {
     display: flex;
     margin: 0px 1.5rem;
@@ -233,4 +237,104 @@ main {
     font-size: 1.5rem;
     margin-left: 0.5rem;
     margin-right: 1rem;
+}
+
+@media screen and (max-width:600px) {
+
+nav {
+    font-size: 16px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.mobile {
+    visibility: initial;
+    margin-left: 0.5rem;
+    color: black;
+}
+
+
+    aside, .icon-links, .account, .search-bar, .hide {
+        display: none;
+    }
+    
+    .main-all {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .banner {
+        margin: 0;
+        padding: 0;
+    }
+
+    .banner img {
+        display: none;
+    }
+
+    .main-img {
+        display: none;
+    }
+
+    .img-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+}
+
+@media screen and (max-width:1000px) {
+
+nav {
+    font-size: 16px;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+.mobile {
+    visibility: initial;
+    margin-left: 0.5rem;
+    color: black;
+}
+
+aside span {
+    display: hidden;
+}
+
+    .icon-links, .account, .search-bar, .hide {
+        display: none;
+    }
+    
+    .main-all {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .banner {
+        margin: 0;
+        padding: 0;
+    }
+
+    .banner img {
+        display: none;
+    }
+
+    .main-img {
+        display: none;
+    }
+
+    .img-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
 }
